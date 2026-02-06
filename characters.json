@@ -6,7 +6,7 @@
     "age": 17,
     "isActive": true,
     "birthDate": "1970-02-03",
-    "imageUrl": "https://static.jojowiki.com/images/jotaro.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/jotaro.png",
     "role": "Hero",
     "hobbies": ["Marine biology", "Traveling", "Reading"],
     "country": {
@@ -23,7 +23,7 @@
     "age": 68,
     "isActive": true,
     "birthDate": "1920-09-27",
-    "imageUrl": "https://static.jojowiki.com/images/joseph.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/joseph.png",
     "role": "Mentor",
     "hobbies": ["Photography", "Traveling", "Jokes"],
     "country": {
@@ -40,7 +40,7 @@
     "age": 120,
     "isActive": false,
     "birthDate": "1868-04-10",
-    "imageUrl": "https://static.jojowiki.com/images/dio.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/dio.png",
     "role": "Villain",
     "hobbies": ["Manipulation", "Training", "Strategizing"],
     "country": {
@@ -57,7 +57,7 @@
     "age": 15,
     "isActive": true,
     "birthDate": "1985-04-16",
-    "imageUrl": "https://static.jojowiki.com/images/giorno.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/giorno.png",
     "role": "Hero",
     "hobbies": ["Leadership", "Strategy", "Justice"],
     "country": {
@@ -74,7 +74,7 @@
     "age": 20,
     "isActive": true,
     "birthDate": "1980-09-27",
-    "imageUrl": "https://static.jojowiki.com/images/bucciarati.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/bucciarati.png",
     "role": "Leader",
     "hobbies": ["Protecting team", "Planning", "Training"],
     "country": {
@@ -91,7 +91,7 @@
     "age": 24,
     "isActive": true,
     "birthDate": "1966-04-01",
-    "imageUrl": "https://static.jojowiki.com/images/polnareff.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/polnareff.png",
     "role": "Ally",
     "hobbies": ["Sword training", "Cooking", "Traveling"],
     "country": {
@@ -108,7 +108,7 @@
     "age": 16,
     "isActive": true,
     "birthDate": "1983-05-18",
-    "imageUrl": "https://static.jojowiki.com/images/josuke.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/josuke.png",
     "role": "Hero",
     "hobbies": ["Fixing things", "Hanging out", "Music"],
     "country": {
@@ -125,7 +125,7 @@
     "age": 19,
     "isActive": true,
     "birthDate": "1992-03-28",
-    "imageUrl": "https://static.jojowiki.com/images/jolyne.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/jolyne.png",
     "role": "Hero",
     "hobbies": ["Working out", "Planning escapes", "Reading"],
     "country": {
@@ -142,7 +142,7 @@
     "age": 20,
     "isActive": true,
     "birthDate": "1979-09-18",
-    "imageUrl": "https://static.jojowiki.com/images/rohan.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/rohan.png",
     "role": "Neutral",
     "hobbies": ["Drawing", "Research", "Traveling"],
     "country": {
@@ -159,7 +159,7 @@
     "age": 17,
     "isActive": false,
     "birthDate": "1970-08-08",
-    "imageUrl": "https://static.jojowiki.com/images/kakyoin.png",
+    "imageUrl": "https://raw.githubusercontent.com/JulienneNsonsa/dataset-project-webontwikkeling/refs/heads/main/images/kakyoin.png",
     "role": "Ally",
     "hobbies": ["Chess", "Painting", "Studying"],
     "country": {
@@ -170,4 +170,6 @@
     }
   }
 ]
+
+
 
