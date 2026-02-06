@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Japan",
+    "continent": "Asia",
+    "population": 125000000,
+    "flagImage": "https://flagcdn.com/w320/jp.png",
+    "isEU": false
+  },
+  {
+    "id": 2,
+    "name": "United Kingdom",
+    "continent": "Europe",
+    "population": 67000000,
+    "flagImage": "https://flagcdn.com/w320/gb.png",
+    "isEU": false
+  },
+  {
+    "id": 3,
+    "name": "Italy",
+    "continent": "Europe",
+    "population": 59000000,
+    "flagImage": "https://flagcdn.com/w320/it.png",
+    "isEU": true
+  },
+  {
+    "id": 4,
+    "name": "France",
+    "continent": "Europe",
+    "population": 65000000,
+    "flagImage": "https://flagcdn.com/w320/fr.png",
+    "isEU": true
+  },
+  {
+    "id": 5,
+    "name": "United States",
+    "continent": "North America",
+    "population": 331000000,
+    "flagImage": "https://flagcdn.com/w320/us.png",
+    "isEU": false
+  }
+]

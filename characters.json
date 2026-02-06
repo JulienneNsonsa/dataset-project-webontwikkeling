@@ -1,0 +1,173 @@
+[
+  {
+    "id": 101,
+    "name": "Jotaro Kujo",
+    "description": "A stoic and powerful Stand user known for his calm demeanor and immense strength.",
+    "age": 17,
+    "isActive": true,
+    "birthDate": "1970-02-03",
+    "imageUrl": "https://static.jojowiki.com/images/jotaro.png",
+    "role": "Hero",
+    "hobbies": ["Marine biology", "Traveling", "Reading"],
+    "country": {
+      "id": 1,
+      "name": "Japan",
+      "continent": "Asia",
+      "flagImage": "https://flagcdn.com/w320/jp.png"
+    }
+  },
+  {
+    "id": 102,
+    "name": "Joseph Joestar",
+    "description": "A clever and humorous fighter known for his unpredictable tactics.",
+    "age": 68,
+    "isActive": true,
+    "birthDate": "1920-09-27",
+    "imageUrl": "https://static.jojowiki.com/images/joseph.png",
+    "role": "Mentor",
+    "hobbies": ["Photography", "Traveling", "Jokes"],
+    "country": {
+      "id": 2,
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "flagImage": "https://flagcdn.com/w320/gb.png"
+    }
+  },
+  {
+    "id": 103,
+    "name": "Dio Brando",
+    "description": "A charismatic and ruthless villain seeking ultimate power.",
+    "age": 120,
+    "isActive": false,
+    "birthDate": "1868-04-10",
+    "imageUrl": "https://static.jojowiki.com/images/dio.png",
+    "role": "Villain",
+    "hobbies": ["Manipulation", "Training", "Strategizing"],
+    "country": {
+      "id": 2,
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "flagImage": "https://flagcdn.com/w320/gb.png"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Giorno Giovanna",
+    "description": "A calm and ambitious leader striving to reform the mafia.",
+    "age": 15,
+    "isActive": true,
+    "birthDate": "1985-04-16",
+    "imageUrl": "https://static.jojowiki.com/images/giorno.png",
+    "role": "Hero",
+    "hobbies": ["Leadership", "Strategy", "Justice"],
+    "country": {
+      "id": 3,
+      "name": "Italy",
+      "continent": "Europe",
+      "flagImage": "https://flagcdn.com/w320/it.png"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Bruno Bucciarati",
+    "description": "A loyal and brave gang leader with a strong sense of justice.",
+    "age": 20,
+    "isActive": true,
+    "birthDate": "1980-09-27",
+    "imageUrl": "https://static.jojowiki.com/images/bucciarati.png",
+    "role": "Leader",
+    "hobbies": ["Protecting team", "Planning", "Training"],
+    "country": {
+      "id": 3,
+      "name": "Italy",
+      "continent": "Europe",
+      "flagImage": "https://flagcdn.com/w320/it.png"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Jean Pierre Polnareff",
+    "description": "A passionate swordsman seeking revenge for his sister.",
+    "age": 24,
+    "isActive": true,
+    "birthDate": "1966-04-01",
+    "imageUrl": "https://static.jojowiki.com/images/polnareff.png",
+    "role": "Ally",
+    "hobbies": ["Sword training", "Cooking", "Traveling"],
+    "country": {
+      "id": 4,
+      "name": "France",
+      "continent": "Europe",
+      "flagImage": "https://flagcdn.com/w320/fr.png"
+    }
+  },
+  {
+    "id": 107,
+    "name": "Josuke Higashikata",
+    "description": "A kind-hearted student with a powerful healing Stand.",
+    "age": 16,
+    "isActive": true,
+    "birthDate": "1983-05-18",
+    "imageUrl": "https://static.jojowiki.com/images/josuke.png",
+    "role": "Hero",
+    "hobbies": ["Fixing things", "Hanging out", "Music"],
+    "country": {
+      "id": 1,
+      "name": "Japan",
+      "continent": "Asia",
+      "flagImage": "https://flagcdn.com/w320/jp.png"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Jolyne Cujoh",
+    "description": "A tough and determined fighter imprisoned for a crime she didn’t commit.",
+    "age": 19,
+    "isActive": true,
+    "birthDate": "1992-03-28",
+    "imageUrl": "https://static.jojowiki.com/images/jolyne.png",
+    "role": "Hero",
+    "hobbies": ["Working out", "Planning escapes", "Reading"],
+    "country": {
+      "id": 5,
+      "name": "United States",
+      "continent": "North America",
+      "flagImage": "https://flagcdn.com/w320/us.png"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Rohan Kishibe",
+    "description": "A famous manga artist with a unique and eccentric personality.",
+    "age": 20,
+    "isActive": true,
+    "birthDate": "1979-09-18",
+    "imageUrl": "https://static.jojowiki.com/images/rohan.png",
+    "role": "Neutral",
+    "hobbies": ["Drawing", "Research", "Traveling"],
+    "country": {
+      "id": 1,
+      "name": "Japan",
+      "continent": "Asia",
+      "flagImage": "https://flagcdn.com/w320/jp.png"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Kakyoin Noriaki",
+    "description": "A calm and intelligent Stand user loyal to his friends.",
+    "age": 17,
+    "isActive": false,
+    "birthDate": "1970-08-08",
+    "imageUrl": "https://static.jojowiki.com/images/kakyoin.png",
+    "role": "Ally",
+    "hobbies": ["Chess", "Painting", "Studying"],
+    "country": {
+      "id": 1,
+      "name": "Japan",
+      "continent": "Asia",
+      "flagImage": "https://flagcdn.com/w320/jp.png"
+    }
+  }
+]
+
